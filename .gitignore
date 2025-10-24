@@ -1,0 +1,11 @@
+# Ignore local environment, API keys, and data
+.env
+venv*/
+__pycache__/
+faiss_index/
+manual.pdf
+
+# Mac and system files
+.DS_Store
+
+
